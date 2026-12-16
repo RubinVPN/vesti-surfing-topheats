@@ -1,0 +1,13 @@
+{
+  "sport_id": "10",
+  "history_days": 400,
+  "hide_ids": [],
+  "hide_words": ["тренировк", "семинар", "вебинар"],
+  "hide_organisers": ["Nelson Mandela Bay"],
+  "international_ids": [],
+  "international_organisers": [],
+  "max_rows_per_division": 100,
+  "max_results_per_run": 12,
+  "refresh_finished_days": 3,
+  "request_gap_ms": 800
+}
